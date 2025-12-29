@@ -1,0 +1,10 @@
+celery
+redis
+flower
+python-dotenv
+fastapi
+uvicorn
+celery-redbeat
+pytest
+pytest-celery
+requests
